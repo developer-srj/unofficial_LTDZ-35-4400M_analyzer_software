@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- USB serial adapters supported directly by LTDZ-35-4400M's built-in drivers.
+     vendor-id / product-id values are decimal integers as required by Android. -->
+<resources>
+    <!-- WCH CH340 / CH341 / CH343 / CH9102 (0x1A86 = 6790) -->
+    <!-- Primary LTDZ 35-4400M board chip: CH340G (0x1A86:0x7523) -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <!-- CH341 (0x1A86:0x5523) -->
+    <usb-device vendor-id="6790" product-id="21795" />
+    <!-- CH340K / CH340E (0x1A86:0x7522) -->
+    <usb-device vendor-id="6790" product-id="29986" />
+    <!-- CH343 (0x1A86:0x55D3) -->
+    <usb-device vendor-id="6790" product-id="21971" />
+    <!-- CH9102 (0x1A86:0x55D4) -->
+    <usb-device vendor-id="6790" product-id="21972" />
+    <!-- CH344 (0x1A86:0x55D5) -->
+    <usb-device vendor-id="6790" product-id="21973" />
+    <!-- CH9143 / CH9103 (0x1A86:0x55D8) -->
+    <usb-device vendor-id="6790" product-id="21976" />
+    <!-- CH340S (0x1A86:0x5512) -->
+    <usb-device vendor-id="6790" product-id="21778" />
+    <!-- Any other WCH CDC/ACM device -->
+    <usb-device vendor-id="6790" class="2" />
+
+    <!-- Silicon Labs CP210x (0x10C4 = 4292) -->
+    <usb-device vendor-id="4292" product-id="60000" /> <!-- CP2102/CP2104 0xEA60 -->
+    <usb-device vendor-id="4292" product-id="60016" /> <!-- CP2105 0xEA70 -->
+    <usb-device vendor-id="4292" product-id="60017" /> <!-- CP2108 0xEA71 -->
+    <usb-device vendor-id="4292" product-id="60032" /> <!-- CP2110 0xEA80 -->
+
+    <!-- FTDI (0x0403 = 1027) -->
+    <usb-device vendor-id="1027" product-id="24577" /> <!-- FT232R 0x6001 -->
+    <usb-device vendor-id="1027" product-id="24592" /> <!-- FT2232 0x6010 -->
+    <usb-device vendor-id="1027" product-id="24593" /> <!-- FT4232 0x6011 -->
+    <usb-device vendor-id="1027" product-id="24596" /> <!-- FT232H 0x6014 -->
+    <usb-device vendor-id="1027" product-id="24597" /> <!-- FT230X/FT231X 0x6015 -->
+
+    <!-- Prolific PL2303 (0x067B = 1659) -->
+    <usb-device vendor-id="1659" product-id="8963" />  <!-- PL2303 0x2303 -->
+    <usb-device vendor-id="1659" product-id="9123" />  <!-- PL2303GC 0x23A3 -->
+    <usb-device vendor-id="1659" product-id="9139" />  <!-- PL2303GB 0x23B3 -->
+    <usb-device vendor-id="1659" product-id="9155" />  <!-- PL2303GT 0x23C3 -->
+    <usb-device vendor-id="1659" product-id="9171" />  <!-- PL2303GL 0x23D3 -->
+    <usb-device vendor-id="1659" product-id="9187" />  <!-- PL2303GE 0x23E3 -->
+    <usb-device vendor-id="1659" product-id="9203" />  <!-- PL2303GS 0x23F3 -->
+
+    <!-- STMicroelectronics Virtual COM Port (0x0483 = 1155) -->
+    <usb-device vendor-id="1155" product-id="22336" /> <!-- STM32 VCP 0x5740 -->
+
+    <!-- Generic USB CDC/ACM (Communications Class 2, Subclass 2) -->
+    <usb-device class="2" subclass="2" />
+</resources>

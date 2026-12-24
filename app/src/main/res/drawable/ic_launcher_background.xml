@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep slate-graphite analyzer base -->
+    <path
+        android:fillColor="#0B0F14"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Elevated dark instrument dial ring -->
+    <path
+        android:fillColor="#111821"
+        android:pathData="M54,18a36,36 0,1 0,0.01 0z" />
+    <path
+        android:pathData="M54,18a36,36 0,1 0,0.01 0z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#263342" />
+    <!-- Precision RF graticule grid -->
+    <path
+        android:pathData="M27,27L27,81M40.5,27L40.5,81M54,27L54,81M67.5,27L67.5,81M81,27L81,81M27,27L81,27M27,40.5L81,40.5M27,54L81,54M27,67.5L81,67.5M27,81L81,81"
+        android:strokeWidth="0.75"
+        android:strokeColor="#1E2B38" />
+    <!-- Amber-tinted center reticle ticks -->
+    <path
+        android:pathData="M54,24L54,29M54,79L54,84M24,54L29,54M79,54L84,54"
+        android:strokeWidth="1.6"
+        android:strokeColor="#6B5A2C"
+        android:strokeLineCap="round" />
+</vector>
